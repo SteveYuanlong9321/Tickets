@@ -112,7 +112,7 @@ Tickets App · Version 7.0.0
 
 我支持开发者和普通用户在遵守适用许可证的前提下，自主学习、研究和使用本项目，也不反对个人使用 AI 工具辅助开发。本声明针对的是未经许可的数据获取与使用行为，并非对普通用户的限制。
 
-本声明表达项目作者对 AI 数据使用的立场；**它不修改本仓库现有 LICENSE 的条款，也不追溯撤销此前已经授予的许可证权利**。如未来调整项目许可证，将另行明确说明适用范围与生效方式。
+本声明表达项目作者对 AI 数据使用的立场。项目现提供 Apache-2.0 与 MITNC-1.1 双许可证选择，具体适用范围及第三方内容例外请参阅下方许可证说明。Apache-2.0 仍是独立许可选项，本声明不修改其条款或追溯撤销此前已授予的权利。
 
 ## Position on AI Use
 
@@ -120,4 +120,27 @@ As the project author, I do not welcome Anthropic or its affiliates, including C
 
 Developers and ordinary users remain welcome to learn from, research, and use this project under its applicable license. I do not object to individuals using AI tools to assist their own development. This position concerns unauthorized collection and use of project material, not ordinary users.
 
-This statement expresses the project author's position on AI data use. **It does not amend the terms of the repository's existing LICENSE or retroactively revoke rights already granted under that license.** Any future license change will be documented separately, including its scope and effective date.
+This statement expresses the project author's position on AI data use. The project now offers a choice of Apache-2.0 and MITNC-1.1 licenses; see the license section below for scope and third-party material exclusions. Apache-2.0 remains an independent licensing option, and this statement does not amend its terms or retroactively revoke rights already granted under it.
+
+
+## 许可证 / License
+
+本项目中由项目作者拥有版权或有权重新许可的原创代码与文档，提供以下双许可证选择：
+
+- **Apache License 2.0**：见 [LICENSE](LICENSE)。
+- **MIT + No Capture License 1.1 (MITNC-1.1)**：见 [LICENSE-MITNC-1.1](LICENSE-MITNC-1.1)。该许可证为 source-available 许可证，并非 OSI 认可的开源许可证。SPDX 标识：`LicenseRef-MITNC-1.1`。
+
+使用者可选择并遵守其中一个适用许可证。Apache-2.0 仍然作为独立许可选项有效；增加 MITNC-1.1 不会修改或撤销 Apache-2.0 已授予的权利。MITNC-1.1 的排除条款仅按其正文定义和条件适用，并不意味着所有 AI 公司自动被排除。
+
+本许可声明不覆盖第三方代码、依赖、服务、商标、图片、数据、APK 或其他第三方材料；这些内容继续适用各自的许可证、条款或权利声明。请在使用或分发前核对相关文件和第三方声明。
+
+## License
+
+Original code and documentation in this project that are owned by the project author or that the author is authorized to relicense are offered under a choice of:
+
+- **Apache License 2.0**: see [LICENSE](LICENSE).
+- **MIT + No Capture License 1.1 (MITNC-1.1)**: see [LICENSE-MITNC-1.1](LICENSE-MITNC-1.1). This is a source-available license, not an OSI-approved open-source license. SPDX identifier: `LicenseRef-MITNC-1.1`.
+
+A recipient may choose and comply with either applicable license. Apache-2.0 remains an independent licensing option; adding MITNC-1.1 does not amend or revoke rights already granted under Apache-2.0. The MITNC-1.1 exclusion applies only as defined by its text and conditions; it does not automatically exclude every AI company.
+
+This licensing statement does not cover third-party code, dependencies, services, trademarks, images, data, APKs, or other third-party materials. Those remain subject to their own licenses, terms, and rights notices. Review the relevant files and third-party notices before use or redistribution.
