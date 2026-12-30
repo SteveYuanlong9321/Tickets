@@ -63,11 +63,14 @@ jobs:
                       if not r.get("draft") and not r.get("prerelease")]
 
           def releases_for_appspace():
-              url = f"https://api.github.com/repos/{APPSPACE_REPO}/releases?per_page=100"
-              request = Request(url, headers={"User-Agent": "Steve-FDroid-Repo"})
-              with urlopen(request, timeout=30) as response:
-                  items = json.load(response)
-              return [r for r in items if not r.get("draft") and not r.get("prerelease")]
+              raw = subprocess.check_output(
+                  ["gh", "api", "--paginate", "--slurp",
+                   f"repos/{APPSPACE_REPO}/releases?per_page=100"],
+                  text=True,
+              )
+              pages = json.loads(raw)
+              return [r for page in pages for r in page
+                      if not r.get("draft") and not r.get("prerelease")]
 
           def expected_files(releases, prefix=""):
               names = set()
